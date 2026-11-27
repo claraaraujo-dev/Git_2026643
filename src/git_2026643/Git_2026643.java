@@ -6,7 +6,7 @@ package git_2026643;
 
 /**
  *
- * @author damilareolowoniyi
+ * @author Clara
  */
 public class Git_2026643 {
 
@@ -15,6 +15,7 @@ public class Git_2026643 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        System.out.println("Clara - 2026643");
     }
     
 }
